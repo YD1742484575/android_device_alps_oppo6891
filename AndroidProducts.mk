@@ -6,9 +6,9 @@
 #
 
 PRODUCT_MAKEFILES := \
-    $(LOCAL_DIR)/omni_oppo6891.mk
+    $(LOCAL_DIR)/twrp_oppo6891.mk
 
 COMMON_LUNCH_CHOICES := \
-    omni_oppo6891-user \
-    omni_oppo6891-userdebug \
-    omni_oppo6891-eng
+    twrp_oppo6891-user \
+    twrp_oppo6891-userdebug \
+    twrp_oppo6891-eng
